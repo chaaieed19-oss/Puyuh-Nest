@@ -435,6 +435,17 @@ section h2{translate:calc(var(--sp,0)*min(46px,4vw)) 0}section .lead{translate:c
 .ba-note{border:2px dashed var(--cu)}.ba-ul{list-style:none;padding:0;margin:8px 0 0;display:grid;gap:9px}.ba-ul li{position:relative;padding-left:1.5em;line-height:1.4;font-size:.95em}.ba-ul li::before{content:"✓";position:absolute;left:0;font-weight:700;color:var(--cx)}.ba-ul.x li::before{content:"✕";color:var(--rd)}.ba-ul.num{counter-reset:k}.ba-ul.num li::before{counter-increment:k;content:counter(k)"."}.ba-src{font-size:.78em;opacity:.8}
 .pp.pw{max-width:520px;margin-inline:auto}.pw .pt{justify-content:center}.pw .pcap{text-align:center}.pw .pm{margin-top:18px}.pcard.open{box-shadow:inset 0 0 0 2px var(--cu)}
 #xr{overflow-x:auto;overflow-y:hidden;-webkit-overflow-scrolling:touch}#xr .gc{min-width:520px}
+/* tata letak lebih rapat */
+.lk{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:28px;align-items:stretch}.lk #dm{display:contents}.lk #dm .c:nth-child(3){grid-column:1/-1!important}
+.g4v>.c.vt{flex-direction:row;flex-wrap:wrap;align-content:flex-start}.g4v>.c.vt>.hd,.g4v>.c.vt>.n,.g4v>.c.vt>span:not(.chp){flex:0 0 100%}.g4v .pbtn{margin-top:12px}
+.pp.pw{max-width:none}.pw .ppi{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(18px,3vw,44px);align-items:center}
+.pw .pm{grid-column:1;grid-row:1/3;margin:18px 0 0;max-width:640px;justify-self:end}
+.pw .pt{grid-column:2;grid-row:1;flex-direction:column;align-items:stretch;align-self:end;margin:18px 0 0;gap:10px;justify-content:flex-start}
+.pw .pt button{display:flex;align-items:center;gap:14px;text-align:left;padding:8px 18px 8px 8px;border-radius:18px;font-size:.95em}
+.pw .pt button::before{content:"";flex:0 0 64px;height:52px;border-radius:12px;background:var(--th) center/cover}
+.pw .pcap{grid-column:2;grid-row:2;align-self:start;text-align:left;font-size:1.05em;line-height:1.45;margin:6px 0 0!important}
+@media(max-width:820px){.lk{grid-template-columns:1fr 1fr}.lk>div:first-child{grid-column:1/-1}.pw .ppi{grid-template-columns:1fr}.pw .pm,.pw .pt,.pw .pcap{grid-column:1;grid-row:auto;max-width:none;justify-self:stretch}.pw .pt{flex-direction:row;flex-wrap:wrap}.pw .pt button::before{display:none}.pw .pcap{text-align:center}}
+.pp{visibility:hidden;transition:grid-template-rows .4s cubic-bezier(.2,.8,.2,1),visibility 0s .4s}.pp.open{visibility:visible;transition-delay:0s}.pp:not(.open) .ppi{padding:0}@media(prefers-reduced-motion:reduce){.pp{transition:none}}
 </style></head><body>
 <div id="ld"><b id="ldn">0</b><span>Menghangatkan kandang…</span></div><div id="pg"></div><aside id="sp"><span>DARI BIBIT KE CUAN</span><em id="sn">01</em></aside><div id="ct"></div>
 <nav id="nv"><button id="bp" title="Sebelumnya (←)">‹</button><button id="bn" title="Berikutnya (→)">›</button><button id="bs" title="Cari (/)">Cari</button><button id="bm" title="Menu (M)">☰</button><button id="bt" title="Tema (T)">◐</button><button id="bf" title="Layar penuh (F)">⛶</button></nav>
@@ -514,8 +525,8 @@ section h2{translate:calc(var(--sp,0)*min(46px,4vw)) 0}section .lead{translate:c
 <label style="margin-top:18px">Harga jual produk jadi / ekor <b id="vh2"></b></label><input id="dh" type="range" min="10000" max="25000" step="500" value="15000">
 <label>Jumlah afkir per kohort <b id="va2"></b></label><input id="da" type="range" min="0" max="2000" step="1" value="1957">
 </div>
-<div><h3>Penerimaan Puyuh Nest per kohort</h3><p class="gh">Tinggi kolom = penerimaan Puyuh Nest per kohort.</p><div class="dr" id="dr"></div><p class="sdt" id="dt"></p>
-<h3 style="margin-top:18px">Bila yang laku baru sedikit</h3><label>Porsi laku per hari <b id="vp2"></b></label><input id="dp" type="range" min="1" max="50" value="10"><div class="out" id="dm" style="margin-top:8px"></div></div></div>
+<div><h3>Penerimaan Puyuh Nest per kohort</h3><p class="gh">Tinggi kolom = penerimaan Puyuh Nest per kohort.</p><div class="dr" id="dr"></div><p class="sdt" id="dt"></p></div></div>
+<div class="lk"><div><h3>Bila yang laku baru sedikit</h3><label>Porsi laku per hari <b id="vp2"></b></label><input id="dp" type="range" min="1" max="50" value="10"></div><div class="out" id="dm"></div></div>
 <p class="sm" style="margin-top:12px"><span class="tg" style="margin:0 8px 0 0">Skenario penulis</span>Harga jual adalah skenario, sebelum investasi freezer, mesin vakum, dan biaya izin.</p></section>
 
 <section class="d" data-t="Turunan Bermitra"><h2>Prospek usaha turunan bila bermitra</h2><p class="lead">Konsep 2 · Bermitra. Mitra membeli dari peternak lalu menjual lagi dengan harga lebih tinggi.</p>
@@ -754,7 +765,7 @@ const btn=c.querySelector(".pbtn"),pp=document.getElementById("pp3"),imgs=[...pp
 const CAP=["Puyuh afkir dimarinasi utuh lalu divakum, siap masak.","Puyuh afkir dipotong dan dimarinasi, divakum per kemasan.","Telur puyuh berbumbu dalam kemasan vakum, contoh olahan lain."],NOTE=" Ilustrasi, bukan foto produk jadi.";let k=0;
 const show=i=>{k=i;imgs.forEach((m,j)=>m.classList.toggle("on",j==i));tabs.forEach((t,j)=>{t.classList.toggle("on",j==i);t.setAttribute("aria-pressed",j==i)});cap.textContent=CAP[i]+NOTE},
 set=o=>{c.classList.toggle("open",o);pp.classList.toggle("open",o);btn.setAttribute("aria-expanded",o);pp.toggleAttribute("inert",!o);if(o)setTimeout(()=>pp.scrollIntoView({block:"nearest",behavior:(typeof R!="undefined"&&R)?"auto":"smooth"}),150)};
-show(0);
+show(0);tabs.forEach((t,j)=>t.style.setProperty("--th",'url("'+imgs[j].src+'")'));
 const H=e=>{const t=e.target;
  if(t.closest(".pm")){e.stopPropagation();opn(imgs[k],imgs);return}
  const tb=t.closest(".pt button");if(tb){e.stopPropagation();show(tabs.indexOf(tb));return}
